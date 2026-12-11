@@ -1,0 +1,18 @@
+# Skate Punk radio credits
+
+These recordings are distributed as separate tracks under the licenses below. The dates indicate when the original recordings were made or released. Each track uses a constant playback-level adjustment and is encoded as stereo Ogg Vorbis. The musical recordings retain their listed licenses.
+
+| Artist | Tracks | Original recording or release | License and source |
+|---|---|---|---|
+| [Sinkhole](http://slower.net/sinkhole) | Casemaker, Waterbug | *Groping for Trout*, recorded 1993 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [Artist release and license](https://tulrich.com/sinkhole/groping_for_trout/) · [Downloads](https://archive.org/details/Sinkhole_GropingForTrout) |
+| [Sinkhole](http://slower.net/sinkhole) | See-Through, Anyhow Anyway | *Space Freak*, recorded 1994, released 1995 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [Artist release and license](https://tulrich.com/sinkhole/space_freak/) · [Downloads](https://archive.org/details/Sinkhole_Space_Freak) |
+| [Sinkhole](http://slower.net/sinkhole) | Donut | *Core Sample*, 1996 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [Artist release and license](https://tulrich.com/sinkhole/core_sample/) · [Download](https://archive.org/details/Sinkhole_CoreSample) |
+| D-Sailors | The Devil stole my Saxophon | *Mind Dressing*, 2000 | [CC BY-SA 2.0 Germany](https://creativecommons.org/licenses/by-sa/2.0/de/) · [Artist recording and permission](https://commons.wikimedia.org/wiki/File:D-Sailors_The-Devil-stole-my-Saxophon.ogg) |
+| Švindl | Vražda | 2009 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [Artist recording and permission](https://commons.wikimedia.org/wiki/File:Svindl_-_Vrazda.ogg) |
+| Anti-Otpad | Godinama | *Totalno sam ljut na ovaj svijet*, 1997 | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) · [Label catalog](https://www.monteparadiso.hr/hr/netlabel) · [Download and license](https://archive.org/details/Anti-Otpad-Totalno.sam.ljut.na.ovaj.svijet) |
+| Anti-Otpad | Sunce je brže | *Radnički san*, recorded 1999, released 2000 | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) · [Label catalog](https://www.monteparadiso.hr/hr/netlabel) · [Download and license](https://archive.org/details/Anti-Otpad-RadSan) |
+| Barrakuda | The Last Interceptor | *It's A Horror!*, 2005 | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) · [Label catalog](https://www.monteparadiso.hr/hr/netlabel) · [Download and license](https://archive.org/details/Barrakuda-ItsAHorror) |
+| Barrakuda | Express Mess | *Knockout*, 2005 | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) · [Label catalog](https://www.monteparadiso.hr/hr/netlabel) · [Download and license](https://archive.org/details/Barrakuda-Knockout) |
+| Barrakuda | Now You Know | *31 X Yeah!*, 2006 | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) · [Label catalog](https://www.monteparadiso.hr/hr/netlabel) · [Download and license](https://archive.org/details/Barrakuda-31XYeah) |
+| Reanimacija | Streets of Pula, Želim živjeti | *Streets of Pula*, 2005 | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) · [Label catalog](https://www.monteparadiso.hr/hr/netlabel) · [Downloads and license](https://archive.org/details/Reanimacija-Streets.Of.Pula) |
+| Reanimacija | Reanimacija | *SME! (Savršene mozgovne egzibicije)*, 2009 | [CC BY-SA 3.0 Croatia](https://creativecommons.org/licenses/by-sa/3.0/hr/) · [Label catalog](https://www.monteparadiso.hr/hr/netlabel) · [Download and license](https://archive.org/details/Reanimacija-Sme) |

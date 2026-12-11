@@ -1,0 +1,9 @@
+{
+  "component": "game-assets",
+  "version": "0.0.1",
+  "description": "World materials and maps, UI, sound effects and music",
+  "packs": [
+    "relay-world.pak",
+    "relay-game.pak"
+  ]
+}

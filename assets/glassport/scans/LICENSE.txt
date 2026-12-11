@@ -1,0 +1,9 @@
+Poly Haven scenery and material assets — CC0 1.0 Universal
+
+Glassport's rock scans, gravel, brick, concrete, and Kloofendal sky
+come from Poly Haven and are made available under CC0 1.0 Universal.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+The source asset links, creators, and Glassport adaptations are recorded in
+../CREDITS.md. Poly Haven does not endorse this project.

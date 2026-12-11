@@ -1,0 +1,5 @@
+punk.txt|Skate Punk
+heavy.txt|Heavy Rock
+synth.txt|Synthwave
+dnb.txt|Drum & Bass
+funk.txt|Funk & Groove

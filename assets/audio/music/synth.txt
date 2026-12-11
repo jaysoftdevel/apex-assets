@@ -1,0 +1,15 @@
+synth-bogart-maximum-overdrive.ogg|Bogart VGM - Maximum Overdrive
+synth-holizna-night-life.ogg|HoliznaCC0 - Night Life
+synth-zodik-timeq.ogg|Zodik - TimeQ
+synth-holizna-fires-uptown.ogg|HoliznaCC0 - Fires Uptown
+synth-tarush-cyberpunk-beauty.ogg|Tarush Singhal - Cyberpunk Beauty
+synth-holizna-all-the-fight-left.ogg|HoliznaCC0 - All The Fight Left
+synth-zodik-tedox.ogg|Zodik - Tedox
+synth-bogart-into-the-night.ogg|Bogart VGM - Into the Night
+synth-holizna-machines-with-feelings.ogg|HoliznaCC0 - Machines With Feelings
+synth-zodik-neon-owl.ogg|Zodik - Neon Owl
+synth-bogart-the-cruise.ogg|Bogart VGM - The Cruise
+synth-holizna-street-lights-passing-by.ogg|HoliznaCC0 - Street Lights Passing By
+synth-zodik-path-zion.ogg|Zodik - Path Zion
+synth-vitalezzz-virtual-rush.ogg|vitalezzz - Virtual Rush
+synth-holizna-we-used-to-dance.ogg|HoliznaCC0 - We Used To Dance
