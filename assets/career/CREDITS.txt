@@ -1,0 +1,38 @@
+Apex Relay career characters
+
+The six derived career-driver meshes and their skin and hair textures use
+MakeHuman Community HM08 creative assets distributed under CC0 1.0 Universal.
+The likenesses, color treatments, eye textures and film poses are fictional.
+
+MakeHuman base mesh and macrodetails targets
+Copyright (C) 2020 Data Collection AB, Joel Palmius and Jonas Hauquier.
+Source repository https://github.com/makehumancommunity/makehuman
+Base mesh path makehuman/data/3dobjs/base.obj
+Base mesh Git blob d26635e9326e3cca30778fd7b9c00062b03cce09
+Morph path makehuman/data/targets/macrodetails/
+  african-female-young.target  a7d2b130667cc81ecd1ca0598da9be27bec1864a
+  african-male-young.target    dd5743e48700267d76596f575bf17b4b5cc3b3e0
+  asian-female-young.target    f862c96add11c31ab1ca75c69e1c67ae5e0e3d5f
+  asian-male-young.target      8cd3ef3e9ddb06ee2d166f75f9ac10871251f938
+  caucasian-female-young.target 9d1f0cbeedc9a6a51abe33f1ebb5fa7c5a7edbf1
+  caucasian-male-young.target   c3b82f92c5ced85599199cd184b0faf3b3fc6881
+
+MakeHuman official CC0 system asset pack
+Asset index https://www.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+Source ZIP https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip
+Source ZIP dated 2024-04-14, HTTP entity tag 10bbb7ea-6160e7c0d7996
+  skins/young_african_female/young_darkskinned_female_diffuse.png
+  skins/young_african_male/young_darkskinned_male_diffuse.png
+  skins/young_asian_female/young_lightskinned_female_diffuse3.png
+  skins/young_asian_male/young_lightskinned_male_diffuse3.png
+  skins/young_caucasian_female/young_lightskinned_female_diffuse.png
+  skins/young_caucasian_male/young_lightskinned_male_diffuse.png
+  hair/{afro01,bob01,bob02,ponytail01,short03,short04}/{model}.obj
+  hair/{afro01,bob01,bob02,ponytail01,short03,short04}/{model}.mhclo
+  hair/{afro01,bob01,bob02,ponytail01,short03,short04}/{model}_diffuse.png
+
+License text https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Rebuild the GLBs with the collector's tools/prepare_career_heads.py. It takes the
+upstream base OBJ and target paths, unpacked CC0 system asset paths and the output
+folder. Generation uses Python 3, NumPy and Pillow. No authoring tools are needed
+at game build or runtime.
