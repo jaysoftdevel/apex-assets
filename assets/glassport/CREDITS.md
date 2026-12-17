@@ -26,3 +26,5 @@ The following CC0 1.0 scans are used outdoors. The concrete color map was calibr
 |---|---:|---|
 | [Asphalt 02](https://polyhaven.com/a/asphalt_02) | 3.0 m | Rob Tuytel |
 | [Asphalt Track](https://polyhaven.com/a/asphalt_track) | 2.0 m | Dimitrios Savva |
+
+The viaduct soffit, coated girder, tidal granite, storefront ceramic, civic paving and drainage grating maps are original procedurally baked Glassport artwork. Their compact mip chains carry BC7 color, BC5 relief and separate occlusion, roughness, metalness and water-retention channels.
